@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ALFARO DRILL 2</title>
+    <link rel="stylesheet" href="style.css">
+   
+</head>
+<body>
+    <div class="container">
+        <h1>Triangle Area Calc</h1>
+        <img class="responsive" src="Triangle.png">
+        <br>
+<!--ACTUAL THING-->
+        <label for="">Base</label>
+        <input ID=Base type="number">
+        <br>
+        <label for="">Height</label>
+        <input ID="Height" type="number">
+        <br>
+        <label for="">Area</label>
+        <input ID="Area" type="number" readonly>
+        <br>
+
+          <button type="button" class="btn btn-success" onclick="window.location.reload()">Refresh</button>
+          <button type="button" ID="Cal" class="btn btn-success">Calculator</button>
+    <script>
+        let Cal=document.getElementById("Area").value;
+        let Area= 1/2*Base*Height
+    </script>
+
+             
+    </div>
+<script src="main.js"></script>
+</body>
+</html>
